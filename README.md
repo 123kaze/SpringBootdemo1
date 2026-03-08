@@ -74,7 +74,7 @@ spring.jpa.show-sql=true             # 在控制台打印 SQL 语句
 ```bash
 .\mvnw.cmd spring-boot:run
 ```
-
+或者直接再IDEA中运行UserController
 项目成功启动后，将默认运行在 `http://localhost:9000`。
 
 ---
@@ -86,4 +86,4 @@ spring.jpa.show-sql=true             # 在控制台打印 SQL 语句
 - [ ] 学习并结合 MyBatis-Plus 替换/对比 JPA 的使用体验。
 
 ---
-*✨ 记录代码点滴，开启全栈之路 ✨*
+*✨ 记录代码点滴 ✨*
